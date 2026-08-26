@@ -1,0 +1,738 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.22f1 (1c726e1fb402) revision 1864302'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Edsel doesn't exist
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 15790 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-08-25T15:05:42Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 24324)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable
+-executeMethod
+ProjectBuilder.BuildProject
+-logFile
+C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Logs\build-project-approved-4.log
+Successfully changed project path to: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable
+C:/Users/Edsel.LAPTOP-7UAHQLP7/Documents/Codex/2026-08-25/do/outputs/GameNetworking_NetworkVariable
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [1500]  Target information:
+
+Player connection [1500]  * "[IP] 192.168.100.54 [Port] 55504 [Flags] 2 [Guid] 1983647528 [EditorId] 1983647528 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-7UAHQLP7) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1500] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1500] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Edsel" at "2026-08-25T15:05:43.1690255Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 24324, path: "C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              cd78277be9a643318046f623b7f8b176
+  Correlation Id:          5f9cbac3cee9841ad33f74c6c0a5947f
+  External correlation Id: 2232562192373897391
+  Machine Id:              6G2DppFK1JjNj5pFzM4bopXg4Kc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Edsel" (connect: 0.37s, validation: 0.06s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Edsel-notifications" at "2026-08-25T15:05:43.2744525Z"
+[Licensing::Module] Connected to LicensingClient (PId: 24324, launch time: 0.01, total connection time: 0.48s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968324423122-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.55s
+[Package Manager] Connected to IPC stream "Upm-24036" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.07 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.22f1 (1c726e1fb402)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Edsel.LAPTOP-7UAHQLP7/Documents/Codex/2026-08-25/do/outputs/GameNetworking_NetworkVariable/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1650 (ID=0x1f9d)
+    Vendor:          NVIDIA
+    VRAM:            3935 MB
+    App VRAM Budget: 3344 MB
+    Driver:          32.0.15.9649
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56036
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.005957 seconds.
+- Loaded All Assemblies, in  0.520 seconds
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.468 seconds
+Domain Reload Profiling: 985ms
+	BeginReloadAssembly (167ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (8ms)
+	RebuildCommonClasses (49ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (219ms)
+		LoadAssemblies (158ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (215ms)
+			TypeCache.Refresh (213ms)
+				TypeCache.ScanAssembly (198ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (469ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (421ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (72ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (151ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 19 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.netcode.gameobjects@2.7.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.netcode.gameobjects@bd2a018756ed)
+    com.unity.transport@2.6.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.transport@6e74a0e6481d)
+    com.unity.burst@1.8.30 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.collections@2.6.8 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.collections@84e8eb3fc12e)
+    com.unity.mathematics@1.3.3 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.modules.animation@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.test-framework@1.6.0 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\Edsel.LAPTOP-7UAHQLP7\Documents\Codex\2026-08-25\do\outputs\GameNetworking_NetworkVariable\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Edsel.LAPTOP-7UAHQLP7/Documents/Codex/2026-08-25/do/outputs/GameNetworking_NetworkVariable
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s749ms
+[308/355    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[351/355    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[352/355    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 137 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Netcode.Editor.CodeGen.INetworkMessageILPP, Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP, Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP, Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Netcode.Editor.CodeGen.INetworkMessageILPP
+
+running Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP
+
+running Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP
+
+running Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[353/355    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[354/355    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.70 seconds), 5 items updated, 355 evaluated
+AssetDatabase: script compilation time: 2.234927s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  4.808 seconds
+Start importing Assets using Guid(00000000000000001000000000000000) (DefaultImporter) -> (artifact id: '4b55c7cb15071bfc086d0e52a7664a41') in 0.0378382 seconds
+Start importing ProjectSettings/InputManager.asset using Guid(00000000000000002000000000000000) (LibraryAssetImporter) -> (artifact id: '3d278bdfa729973ecf92c670ca181c88') in 0.0066569 seconds
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) (LibraryAssetImporter) -> (artifact id: '4aa03ef27a83f311e598313a3ec2fbc3') in 0.0024875 seconds
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: '5c36efbc5252600784b5b5ccfccccf79') in 0.0023377 seconds
+Start importing ProjectSettings/AudioManager.asset using Guid(00000000000000006000000000000000) (LibraryAssetImporter) -> (artifact id: '7bb8de31f311db17f0fefe3abfd595f1') in 0.0023734 seconds
+Start importing ProjectSettings/TimeManager.asset using Guid(00000000000000007000000000000000) (LibraryAssetImporter) -> (artifact id: '52c307e924e96ceef905bcc2cea85a00') in 0.0023719 seconds
+Start importing ProjectSettings/DynamicsManager.asset using Guid(00000000000000008000000000000000) (LibraryAssetImporter) -> (artifact id: '913ceedd18932e74f6c2ac19d4bebe5c') in 0.0020798 seconds
+Start importing ProjectSettings/QualitySettings.asset using Guid(00000000000000009000000000000000) (LibraryAssetImporter) -> (artifact id: '3d22d777d340243128ed3ffa349fb55a') in 0.0021751 seconds
+Start importing ProjectSettings/EditorBuildSettings.asset using Guid(0000000000000000b000000000000000) (LibraryAssetImporter) -> (artifact id: '1923232d45cb936aef47cec131f33975') in 0.0022413 seconds
+Start importing ProjectSettings/EditorSettings.asset using Guid(0000000000000000c000000000000000) (LibraryAssetImporter) -> (artifact id: 'fdcca38f5f1944c9bec0b9f00395ab39') in 0.0020051 seconds
+Start importing ProjectSettings/NavMeshAreas.asset using Guid(00000000000000004100000000000000) (LibraryAssetImporter) -> (artifact id: '4ba0a6bb5cc18b1619eb3b3f4ce570d1') in 0.0022524 seconds
+Start importing ProjectSettings/Physics2DSettings.asset using Guid(00000000000000005100000000000000) (LibraryAssetImporter) -> (artifact id: 'bb8ce7f5b2d944741959db20200075a7') in 0.0021469 seconds
+Start importing ProjectSettings/GraphicsSettings.asset using Guid(00000000000000006100000000000000) (LibraryAssetImporter) -> (artifact id: 'b7a369a9c0780e3bb2635b3b3f88ffe1') in 0.0023763 seconds
+Start importing ProjectSettings/ClusterInputManager.asset using Guid(00000000000000007100000000000000) (LibraryAssetImporter) -> (artifact id: '5a028a71a6163b7bc9a46219c48662ec') in 0.0020541 seconds
+Start importing ProjectSettings/UnityConnectSettings.asset using Guid(0000000000000000a100000000000000) (LibraryAssetImporter) -> (artifact id: '5a6e69f8200d884ded3f19f546ea756a') in 0.0025698 seconds
+Start importing ProjectSettings/PresetManager.asset using Guid(0000000000000000b100000000000000) (LibraryAssetImporter) -> (artifact id: '669bd2cb5cdf99ef516d1350fa42393e') in 0.0021123 seconds
+Start importing ProjectSettings/VFXManager.asset using Guid(0000000000000000c100000000000000) (LibraryAssetImporter) -> (artifact id: 'dd6732d958402095937fd19a0cecb735') in 0.0020498 seconds
+Start importing ProjectSettings/VersionControlSettings.asset using Guid(0000000000000000d100000000000000) (LibraryAssetImporter) -> (artifact id: 'b89f810c452b248c014f182ae5caa680') in 0.0021232 seconds
+Start importing ProjectSettings/MemorySettings.asset using Guid(0000000000000000f100000000000000) (LibraryAssetImporter) -> (artifact id: '19f032dc933bd79e61da5c81f7ddd1ac') in 0.0022352 seconds
+Start importing ProjectSettings/MultiplayerManager.asset using Guid(00000000000000000200000000000000) (LibraryAssetImporter) -> (artifact id: 'f060d13f2990d90fc35c577bb4111c66') in 0.0021425 seconds
+Start importing Library/BuildInstructions using Guid(00000000000000002300000000000000) (DefaultImporter) -> (artifact id: 'ade3aeda13ad9960ede0e143cb33502a') in 0.0007169 seconds
+Start importing Packages/com.unity.nuget.mono-cecil using Guid(90ed072269172012fcebb3cd57b5a869) (DefaultImporter) -> (artifact id: '0d539c5c27d9466d76fd1fba9c65233b') in 0.0007199 seconds
+Start importing Packages/com.unity.modules.imgui using Guid(c060426bfd6e82575228df6656368eaa) (DefaultImporter) -> (artifact id: '7d484ab5933192f91b6a2fb9f7498a1e') in 0.0007259 seconds
+Start importing Packages/com.unity.modules.animation using Guid(1158e311a3101950348dcecb1bebc42d) (DefaultImporter) -> (artifact id: 'ad15220686cb46a8486da5a82128437e') in 0.0006663 seconds
+Start importing Packages/com.unity.test-framework using Guid(33265d99cc03f644590814fd7c9d9012) (DefaultImporter) -> (artifact id: 'bb6c38ffcf6f38ac724d9ac027ca0c21') in 0.0006128 seconds
+Start importing Packages/com.unity.test-framework.performance using Guid(93963ca519b768cbd41ce8514a1fa148) (DefaultImporter) -> (artifact id: '40d5c72f8c722b0c922a3be50a2aa72e') in 0.0006079 seconds
+Start importing Assets/Scripts using Guid(0481fbe00f216894c827b2f36c2a1163) (DefaultImporter) -> (artifact id: '94b377cdbb694dbe80b4d28d563c85dd') in 0.0123314 seconds
+Start importing Packages/com.unity.modules.screencapture using Guid(5469ef0820152a4ae45d400fdc4626e4) (DefaultImporter) -> (artifact id: '1b898430acdbbeb6302342e1f16ef5fd') in 0.0008377 seconds
+Start importing Packages/com.unity.mathematics using Guid(45c97f030cad27ef8667e2ac80bf5783) (DefaultImporter) -> (artifact id: '9c29a0dd1dcdc096ec0904a229682a15') in 0.0006807 seconds
+Start importing Packages/com.unity.modules.imageconversion using Guid(850c54ee0b9e1aa740b1c67792eb1f26) (DefaultImporter) -> (artifact id: '77f78b27bd9bac81a00a007ef6f28867') in 0.0005814 seconds
+Start importing Assets/PolyOne using Guid(c58522cdc5e0093419eeb0ee79d5e461) (DefaultImporter) -> (artifact id: 'c31ecf5d1784551a19849845c4b80925') in 0.0023531 seconds
+Start importing Packages/com.unity.modules.physics using Guid(d6db7caf2e852b75ebb9c6098418179c) (DefaultImporter) -> (artifact id: 'b562405fb5bd1c9305c356f8cfe7a672') in 0.0006876 seconds
+Start importing Assets/Editor using Guid(18ec9afb76d333049a0b3b640dd83d9d) (DefaultImporter) -> (artifact id: '49ea707680265d6f92f2f6329ec68d38') in 0.0116671 seconds
+Start importing Packages/com.unity.modules.uielements using Guid(2808ba6bccb2478ec9c7209d8bf1f3cc) (DefaultImporter) -> (artifact id: '49f971d306aab8cb20ddbc00ca94734a') in 0.0008351 seconds
+Start importing Packages/com.unity.netcode.gameobjects using Guid(294ea8e9bb1b5bc2abd03baecc3f1594) (DefaultImporter) -> (artifact id: 'e953d59648cb0b7f7f66597512c56b9c') in 0.000892 seconds
+Start importing Packages/com.unity.modules.ui using Guid(39728903e57c60021f80449a8bbc0096) (DefaultImporter) -> (artifact id: '9ba448b29b75a8a1f5c4c31201266424') in 0.000702 seconds
+Start importing Packages/com.unity.ext.nunit using Guid(aa43149513e0d0ab612ac9968c8a459c) (DefaultImporter) -> (artifact id: 'ee13436749111590db54b58b9cfcf583') in 0.0006002 seconds
+Start importing Packages/com.unity.transport using Guid(caa345331ea94e64bbce6113623dd5e7) (DefaultImporter) -> (artifact id: 'e719094355e39610d0b8361475cd72b0') in 0.0006874 seconds
+Start importing Packages/com.unity.modules.hierarchycore using Guid(6b81377a4453ba7362eb3322f9bcc6c6) (DefaultImporter) -> (artifact id: 'b5ba94375de312bec58cfc03230046fb') in 0.0014929 seconds
+Start importing Packages/com.unity.modules.jsonserialize using Guid(fc3a810351931f5e6183e16b9beb5563) (DefaultImporter) -> (artifact id: 'ae149b8f46567b37c6b77b16bb572fe8') in 0.0006468 seconds
+Start importing Packages/com.unity.burst using Guid(2db9b03aaf3d8754fea6aa2648512f8c) (DefaultImporter) -> (artifact id: '0d05881254e7fd3570cb6c5b2a1df5ba') in 0.000763 seconds
+Start importing Packages/com.unity.modules.audio using Guid(2d6ba5cbe47e6ad3c87474c56174d4e0) (DefaultImporter) -> (artifact id: '2ad5535b0c9fde796c0a268a703c42c8') in 0.0006371 seconds
+Start importing Packages/com.unity.collections using Guid(6ea2c6f3763d4b5a29419bcb653c9df5) (DefaultImporter) -> (artifact id: '3083acc48391fbb878c60189f22d6001') in 0.000624 seconds
+Start importing Packages/com.unity.burst/Unity.Burst.CodeGen using Guid(0025085fa936303aa05b328e44651f9c) (DefaultImporter) -> (artifact id: 'da87d48daf8566acca1fe2c6c85e70c9') in 0.0008608 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.BurstCompatibilityGen using Guid(00a9bcd29d03e5043aad0c9a7e6185f3) (DefaultImporter) -> (artifact id: '3dd9924ad498f25718ce4d4d035f87b7') in 0.0008617 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Editor using Guid(d1e9e4c1f536d9246ac795d9abc62342) (DefaultImporter) -> (artifact id: '7eaed701002a9747ad365e4801cbfde1') in 0.0008811 seconds
+Start importing Packages/com.unity.burst/Runtime using Guid(e1700f0d2aa03c568eaedb3efe6720f0) (DefaultImporter) -> (artifact id: '8b92d21c9a23dbc0f6bf20116309d43e') in 0.0008632 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor using Guid(0388707d01c6e18409986ad2fadf6faa) (DefaultImporter) -> (artifact id: '2c9d969a354bab3667d6a058214b6606') in 0.0009596 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.LowLevel.ILSupport using Guid(6353acf8df7d746d98d65f640d39ea47) (DefaultImporter) -> (artifact id: '3bfe95cb61b3a0d592374497b51a9e59') in 0.0010951 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics using Guid(b3be5912975a74cc0b42e9039d91daf1) (DefaultImporter) -> (artifact id: 'db7e4658d6f4167db080f5d152bddf79') in 0.0008752 seconds
+Start importing Packages/com.unity.mathematics/Tests using Guid(e3503cbca3a6645cb8298d5cecf03cec) (DefaultImporter) -> (artifact id: '7a7efa4be2c2bba6f2efc8aff051210e') in 0.0008647 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.CodeGen using Guid(d44454e6d25878e46a8495f8a720d7c0) (DefaultImporter) -> (artifact id: 'dc5b6330d6bcd6bbb34157022b1e02b9') in 0.0008466 seconds
+Start importing Packages/com.unity.transport/Editor using Guid(55a300ff4b1cc8c4aa32011951107d60) (DefaultImporter) -> (artifact id: '56d5abc1a01fa233722df2a599f28fd6') in 0.0008545 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner using Guid(950890083f4907541a6ed06d70959e49) (DefaultImporter) -> (artifact id: 'b2380b0eb08023ce063c7b7396ba8e5e') in 0.0008502 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner using Guid(95cdf27b47eb82747ba9e51f41e72a35) (DefaultImporter) -> (artifact id: '77f76be7513a4e9a3b3e2eeeb0b13cad') in 0.0009681 seconds
+Start importing Packages/com.unity.collections/Unity.Collections using Guid(b5713c21e3bf34803880e60596ab7e69) (DefaultImporter) -> (artifact id: 'cfed2240ead5e584460a4650f86e225a') in 0.000846 seconds
+Start importing Packages/com.unity.transport/Runtime using Guid(d547784248f27e348aeac1860989bf5d) (DefaultImporter) -> (artifact id: '1f9d4e67aa17a197fec413c9c4b35940') in 0.0008577 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests using Guid(e5a2c06211b0c224c94202c2cda733fd) (DefaultImporter) -> (artifact id: 'b3c02d19abd6ede18a6d47f1887226ed') in 0.0008486 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/Tests using Guid(0600146fb26ea4138a2f66b89faa9e86) (DefaultImporter) -> (artifact id: '471bb5efc522ca1d3dc593d9c7594c0a') in 0.0008453 seconds
+Start importing Packages/com.unity.burst/Editor using Guid(a6ca3ceb44ad3b13ad15d2de0caf14d0) (DefaultImporter) -> (artifact id: 'b77eb78338e9f974f17eb7df60d7cd81') in 0.0008336 seconds
+Start importing Packages/com.unity.test-framework/Tests using Guid(b70e28337c9001e4390442151ea5542c) (DefaultImporter) -> (artifact id: '88dd20ad2c23d64332e901fda31c7692') in 0.000947 seconds
+Start importing Packages/com.unity.test-framework.performance/Editor using Guid(0855336f89ed65c45a15c56d2269fffd) (DefaultImporter) -> (artifact id: 'e2a496ca2a54bc21997c75cf10ea96b9') in 0.000913 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime using Guid(c83905999e4e71246b5a3ebf2565faf7) (DefaultImporter) -> (artifact id: '22c49a67c80b48f1d500e7a0e97d0165') in 0.0012839 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests.Playmode using Guid(1bc474d6c48563e48bf377774df23cb1) (DefaultImporter) -> (artifact id: '00df3bec1f22919a9dfe00e1760c2354') in 0.0008608 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests using Guid(4c3b5584c2c4c483b9816878d89d3793) (DefaultImporter) -> (artifact id: '1ec40f0db75de92f464c23a2e6f73533') in 0.0008593 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests using Guid(5c67b9b0b7cb745ff9944601a5b65149) (DefaultImporter) -> (artifact id: '74fa25095f66dc387ef11e14b714dc4d') in 0.0007921 seconds
+Start importing Assets/PolyOne/Free Stickman using Guid(fc8e39ce01e90df49a82d05a98c90e08) (DefaultImporter) -> (artifact id: '53dacab79243e4ffc1d6d7bcb9e57440') in 0.0007816 seconds
+Start importing Packages/com.unity.collections/DocCodeSamples.Tests using Guid(ed2c1c145cb193d4d8987d3886bc12b4) (DefaultImporter) -> (artifact id: '26636d22e55ca5da8c3e23d89b25fa92') in 0.0008404 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics.Editor using Guid(ed3cf288b647446a1a4040049eb363d7) (DefaultImporter) -> (artifact id: 'd3eca6a996482eb62a5232eb96f5fb32') in 0.0007901 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime using Guid(6edbafb3b8c712640ae66bb69eabb0a8) (DefaultImporter) -> (artifact id: 'e87c74f33b2b99dd5ff05c90cdbea71a') in 0.0008192 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests.Internal using Guid(ee3c6001d6f4bbf409631328fb4cd463) (DefaultImporter) -> (artifact id: 'c249378977d3bb66d7182029bc57efbf') in 0.0007919 seconds
+Start importing Packages/com.unity.ext.nunit/net40 using Guid(af19581c6078849139e0671f575e4b7c) (DefaultImporter) -> (artifact id: '7cfa80f12945c74956f086b3610c7a51') in 0.0007682 seconds
+Start importing Packages/com.unity.transport/Runtime/WebSocket using Guid(30e5a732f0adcf547806c189c9c14b4c) (DefaultImporter) -> (artifact id: '9eb5368daddcaff8a08a96583397e00f') in 0.0008194 seconds
+Start importing Packages/com.unity.test-framework.performance/Editor/TestReportGraph using Guid(30bb01dc09cb89b4faf344490fee76a7) (DefaultImporter) -> (artifact id: 'c056d2cc8d67d2551a8b28858fc6c1f5') in 0.0007834 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/NetworkVariable using Guid(40a137fab0c0c6a46a2440d9a859755f) (DefaultImporter) -> (artifact id: 'a758372ed8418ed50b4cd1fda7171f72') in 0.0008068 seconds
+Start importing Packages/com.unity.transport/Runtime/Utilities using Guid(4053f9377195b4922a11e58d444b8cae) (DefaultImporter) -> (artifact id: 'b23144b26aa6d0fd61f1a9e2fd0a913a') in 0.0007813 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Measurements using Guid(c0c170ab616b34944bcd5e75cfcb9d06) (DefaultImporter) -> (artifact id: '1d464c796009f8842937b83aa02f7d7a') in 0.000814 seconds
+Start importing Packages/com.unity.ext.nunit/net40/unity-custom using Guid(c0673f99c7a5d42e081a6f88c5a37862) (DefaultImporter) -> (artifact id: 'f4fcd55258eeff1a5f459a9ca176b6e0') in 0.0007817 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Hashing using Guid(e0b5218305f20f9419d00c4ab2adabef) (DefaultImporter) -> (artifact id: 'ac711a25895c36b9d4472c1d62895694') in 0.001033 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation using Guid(f052bccb938ba5a489f370b5a56704c0) (DefaultImporter) -> (artifact id: 'b97466274ad3d72a38bd1cb546f27339') in 0.0008681 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Geometry using Guid(8179f9b7bb3904f5ba86140bea0a128b) (DefaultImporter) -> (artifact id: 'c49907dbfdabccf49117d4ea50ab372d') in 0.0008139 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/Configuration using Guid(b2f70916f7024c66aa5dfe1e43c151a2) (DefaultImporter) -> (artifact id: 'daa5b4030edb6798a629a8efde299488') in 0.000786 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Attributes using Guid(d2bd35c14da30b94c81ec15c7db30136) (DefaultImporter) -> (artifact id: '2686fafd4fe31f00916d69115d66d98c') in 0.000814 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Data using Guid(0369bc643b4a11246a869e582c0f275a) (DefaultImporter) -> (artifact id: '92fd8c6c39ee2a0b810ba93c1dbcf93d') in 0.0007804 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/Unity.PerformanceTesting.Benchmark using Guid(336c58ff186c3f245a1e3353bd539093) (DefaultImporter) -> (artifact id: '568ca3ef0c7f2999c4ad967636184c1d') in 0.0008197 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol using Guid(936c6340f3468444ebb1785b4c311126) (DefaultImporter) -> (artifact id: '483d26fa6f42e15acd6790bf9c72ba8c') in 0.0008725 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/PackageChecker using Guid(a325130169714440ba1b4878082e8956) (DefaultImporter) -> (artifact id: '5caf7063ee2577809851bf76cd972acc') in 0.0008215 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Properties using Guid(d3e017d9ad3f00a4c9e234b0236911b7) (DefaultImporter) -> (artifact id: 'b01fd5d2b1f671ec0cf32c26fb4e248e') in 0.0007771 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Configuration using Guid(d3cc7700dfd03ee4397858710461d179) (DefaultImporter) -> (artifact id: '75ae92a13ebd3730f3acead78c4cf242') in 0.000807 seconds
+Start importing Packages/com.unity.transport/Runtime/Relay using Guid(44f6fc6bdd501984f8e5a15129b51288) (DefaultImporter) -> (artifact id: '95c8e1385a1becb5f6da6e706b7bfdda') in 0.0007931 seconds
+Start importing Packages/com.unity.mathematics/Tests/Properties using Guid(749a3b666b115be46b00490e7232fb1b) (DefaultImporter) -> (artifact id: '09da078a34e113d21562f7936e5f2473') in 0.0008034 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Transports using Guid(a47160f3ea0898241b4677d75dfeb471) (DefaultImporter) -> (artifact id: '4af19847e475a3a3d8d0933bce157de8') in 0.000802 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/CommandLineTest using Guid(b477d1f29b65a674e9d5cdab4eb72b01) (DefaultImporter) -> (artifact id: 'd7abe359a1b05afd93dcd5b5d76cf33e') in 0.0008086 seconds
+Start importing Packages/com.unity.burst/Runtime/Editor using Guid(c433e85ffb033bc99961d95aba84d010) (DefaultImporter) -> (artifact id: '5eb0c2ed7bac43c0b79310451cd8e81e') in 0.0007752 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/Jobs using Guid(15816ede41b819e439cb53115efc62b0) (DefaultImporter) -> (artifact id: '1a08485c28cefb119264fdd980af9c78') in 0.0010804 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/Tests/Editor using Guid(45ad7246e4741472187b3dbd3cfff518) (DefaultImporter) -> (artifact id: '801dfbd8c224532ed73112e7c1e41051') in 0.0008951 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestSettings using Guid(95b719082a664ea45bb56759eed1f271) (DefaultImporter) -> (artifact id: '4d0b04fada6b6a6a34a84bcd27e10c97') in 0.0007941 seconds
+Start importing Packages/com.unity.burst/Runtime/CompilerServices using Guid(d549366794d73f618193482d7f40ae75) (DefaultImporter) -> (artifact id: '464ae15b57cadd431d480396f133d94a') in 0.0008005 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Exceptions using Guid(2643fec0e8509fd409e5aceeba931323) (DefaultImporter) -> (artifact id: '0c1dea2c731b0571e333d852ef121751') in 0.0008072 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Messaging using Guid(563c514253a555b48a68707decc5c088) (DefaultImporter) -> (artifact id: '8d4cab074936aee9556eceb417fd6625') in 0.0007953 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/CommandLineParser using Guid(7602252bdb82b8d45ae3483c3a00d3e1) (DefaultImporter) -> (artifact id: '7f4042be8b266d41f83337d8fd3e2897') in 0.0008491 seconds
+Start importing Packages/com.unity.test-framework.performance/Editor/UIElements using Guid(b6a3ada20a8c4030907eb96c0cb331bc) (DefaultImporter) -> (artifact id: 'c46ea75de8e5e013900ef621f2aac268') in 0.0007942 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor using Guid(d656bc8bb2502584ab6883d254d64782) (DefaultImporter) -> (artifact id: '21b1e32873a3a6cc98c4ab35efe0a4ad') in 0.0007973 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers using Guid(d64d92e4f04a13e4b99ea8d48e9e8ae9) (DefaultImporter) -> (artifact id: '3292843884b5f7b4874453a902cfa1e0') in 0.0007811 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun using Guid(8721cb2237d4a564a94a51f56243bdac) (DefaultImporter) -> (artifact id: '878b6064979e1990108a77cb392d64d1') in 0.0008163 seconds
+Start importing Assets/PolyOne/Free Stickman/Scene using Guid(b797d0143043e084a8dc92335c864cdd) (DefaultImporter) -> (artifact id: '050b5fdec1f589161d77d7c60ad90a79') in 0.0007727 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Connection using Guid(c7155f1167eb96846aab2132b37c2815) (DefaultImporter) -> (artifact id: '45b35b8f8e2cc6f24df2f10a9d1666cf') in 0.000803 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/Jobs using Guid(f778b3b3948af5542847d94f90157bd6) (DefaultImporter) -> (artifact id: '1e680dfe29ba0556259bdc36ca1fb87d') in 0.0007738 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Statistics using Guid(18966f2a7fc5d4073a425a1a3d564494) (DefaultImporter) -> (artifact id: '27acf056631915be7ed5699c314826ed') in 0.0008009 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/UnityTestProtocol using Guid(19e1940646874613a076c6b01d1f3404) (DefaultImporter) -> (artifact id: 'e62a4d5776733de3dd284c7bda3e08bd') in 0.0008212 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Meters using Guid(29eafdd9eaae4d7995048ee61cd0b7d2) (DefaultImporter) -> (artifact id: '2f89c701976b193e80308ee4400360c3') in 0.0010608 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Spawning using Guid(39220c123d44f6847a391c87be47d3a7) (DefaultImporter) -> (artifact id: 'e8859af1567dc7e5e884a1cff309cc0f') in 0.0010562 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner using Guid(49d4c2ab7ff0f4442af256bad7c9d57c) (DefaultImporter) -> (artifact id: '2c2a8c762103d2c2092be30ecefdc9a7') in 0.0007909 seconds
+Start importing Assets/PolyOne/Free Stickman/Prefabs using Guid(89d4286cb26544e4280ba2f327333768) (DefaultImporter) -> (artifact id: 'bca2aa7ca636faf5a6d07059c61223ff') in 0.0007703 seconds
+Start importing Assets/PolyOne/Free Stickman/Materials using Guid(f9596a1575a0ff0449baed4768aac538) (DefaultImporter) -> (artifact id: '82acd1752ea4d5b8b147013aba2de084') in 0.000793 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Assertions using Guid(1ad55f5ad04d1d045a1f287409c650dd) (DefaultImporter) -> (artifact id: '6bdaa59d84691a380c3ba7c1d8bfa849') in 0.0007972 seconds
+Start importing Packages/com.unity.test-framework/Tests/TestNewCustomAssembly using Guid(ca0e5e7973267894ca8e1dceb2210ee5) (DefaultImporter) -> (artifact id: 'ec9729808b7dd6604b68694c1a94e68b') in 0.0007928 seconds
+Start importing Packages/com.unity.transport/Runtime/Layers using Guid(da7c9acdfa0135142bfaac57ca669b49) (DefaultImporter) -> (artifact id: 'ba5c388f327809857b962548d468ef0c') in 0.0007962 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/Api using Guid(fa423365b1ce06a4dbdc6fb4a8597bfa) (DefaultImporter) -> (artifact id: '4f9583793d5edc94661340236f21f4e3') in 0.0007845 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Metrics using Guid(8b953b7e03110e1478bcbd44fc4abe07) (DefaultImporter) -> (artifact id: '2a9dee3af10787a51bdfca281bf3399b') in 0.0008229 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Noise using Guid(abc6c021d7cd541b3956a3969c8c3ccb) (DefaultImporter) -> (artifact id: '003a8a6c85eb7df80ed47a48cbdb725f') in 0.0008108 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils using Guid(bb32bccaf32a6db448d1c0cc99c78688) (DefaultImporter) -> (artifact id: 'b9ac2eaa7c139997734a4cfd1edbf73e') in 0.0007864 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/CodeGen using Guid(bbb4974b4302f435b9f4663c64d8f803) (DefaultImporter) -> (artifact id: 'c812f73d4a77e211c47c7a678520946f') in 0.0007963 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Core using Guid(eb92f4010a5924b408aca753b55bd5ae) (DefaultImporter) -> (artifact id: 'dbf478b6867d3d24840523e1bfe4648c') in 0.0007838 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Logging using Guid(eb2e0b0239cebdd44b534f09be21f1e6) (DefaultImporter) -> (artifact id: '49f5d63942da1b47e9bb4b5c5ea79dba') in 0.0008608 seconds
+Start importing Packages/com.unity.transport/Runtime/Pipelines using Guid(2c439af55be04483ba9d0917fdc6eb98) (DefaultImporter) -> (artifact id: '7a4b38b6f148f82e92d25c71985caa1f') in 0.0008818 seconds
+Start importing Packages/com.unity.mathematics/Tests/Tests using Guid(bccfda2dc5ad3b84eb3a644147ea0010) (DefaultImporter) -> (artifact id: '8cce2a408292c161b8aead17cb931b57') in 0.0011473 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner using Guid(1ddb9e1c877ea80479d1eab4ddaa5d0d) (DefaultImporter) -> (artifact id: '6a7e2bf038898dc9a9d8427c931ca44c') in 0.0010005 seconds
+Start importing Packages/com.unity.transport/Runtime/TLS using Guid(8d83f1c3256b0034dac6785ecf16b8bd) (DefaultImporter) -> (artifact id: 'c66902ec2b7460bdde6af877bef94a47') in 0.0008317 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime using Guid(9d3a545f9ce7b074c95a3b1c3101dee9) (DefaultImporter) -> (artifact id: 'c4b1c3f13ce12f3172915f629142ade4') in 0.0008618 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Components using Guid(2e42215d00468b549bbc69ebf8a74a1e) (DefaultImporter) -> (artifact id: 'de5e650be9ac35f5f6df7cac5f38478d') in 0.0008339 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions using Guid(3e8d6af343b383544ba5743d119f4062) (DefaultImporter) -> (artifact id: '3f6e2ec14976a9de8c44a24fd5a1df3a') in 0.0007768 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI using Guid(7e609b27ad2caa14c83dd9951b6c13c6) (DefaultImporter) -> (artifact id: '112f12c0c6681ccaea11688622ebb526') in 0.0007813 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Profiling using Guid(0fb2af5a23f5eba4eba7151395239c81) (DefaultImporter) -> (artifact id: '5e8a2e8e0be990e6e7d019eff9efd2d8') in 0.0007815 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/NUnitExtension using Guid(3f9202a39620f51418046c7754f215f0) (DefaultImporter) -> (artifact id: 'ab112e9ad4c0d836ad3545dea28bc266') in 0.0007887 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Serialization using Guid(4fd73dafe8658fb4cb3c87f77e783073) (DefaultImporter) -> (artifact id: 'ba5089d5045da060a673eea5a786621b') in 0.0009246 seconds
+Start importing Packages/com.unity.burst/Runtime/Intrinsics using Guid(6fbd9c5e397237e28650cb957742c782) (DefaultImporter) -> (artifact id: 'dc5081b0ab226f1cc403e8e01bf95e97') in 0.0008659 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Timing using Guid(af5e955b406e71a42aef6a74d7c96ff2) (DefaultImporter) -> (artifact id: 'ce2a763c73848acddc74b296ddc213ef') in 0.0007989 seconds
+Start importing Assets/PolyOne/Free Stickman/Model using Guid(af0f6a9a6deb2b047a54f720b2ec0188) (DefaultImporter) -> (artifact id: '3a40c0b8c799d9d35fdd8fe8d4f99911') in 0.0008048 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/Analytics using Guid(df502b16f2458f1458f8546326dc5ef1) (DefaultImporter) -> (artifact id: '7c776c58d16dd192f7f0b0c4f03e7476') in 0.0007874 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/SceneManagement using Guid(ef03104715c587a4d83b4eb3118412e2) (DefaultImporter) -> (artifact id: 'bd230ffcb6d2e851371f282d1a45d883') in 0.0008348 seconds
+Start importing Assets/PolyOne/Free Stickman/Texture using Guid(efcc40f3d0b095443b80efdae396f265) (DefaultImporter) -> (artifact id: '4688329a42be59ff666e8b3939d9a379') in 0.000787 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Messaging using Guid(60efb82fa0154d6caf94fea440f167d4) (DefaultImporter) -> (artifact id: 'e7c4732e7936c26ba5df1cedc77e6fae') in 0.0011249 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Serialization using Guid(90d51da7691e302498265bba08c43636) (DefaultImporter) -> (artifact id: '5b4c2605a9cea8f2ac4f7ea408ad83e9') in 0.0008574 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Messaging/RpcTargets using Guid(b02186acd1144e20acbd0dcb69b14938) (DefaultImporter) -> (artifact id: '0acbfe84cceb3b0a65b3ed25ca264fdf') in 0.0009677 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils/AssemblyProvider using Guid(51557afa652635743b264a309f0a5c60) (DefaultImporter) -> (artifact id: '8a639915519a692529fdf384c74138af') in 0.0009677 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/Callbacks using Guid(61e236e8570a95e4eb754fb291e102e0) (DefaultImporter) -> (artifact id: 'd55b575d8e5d473cc2e43dbbdeaeff7c') in 0.0008521 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/NetworkVariable/Collections using Guid(614a7000210157648b54dd16914b97b5) (DefaultImporter) -> (artifact id: '92a55806b9b0b98915bb2fb8f2c01310') in 0.0008321 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Transports/UTP using Guid(81887adf6d9ca40c9b70728b7018b6f5) (DefaultImporter) -> (artifact id: 'a7394f749ad1746768871d04406eabed') in 0.0008651 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/RemoteHelpers using Guid(91c20d2c22b8b3a4cb6c816bd225591a) (DefaultImporter) -> (artifact id: '30fb2d9dd2eecdb696675b50955e4ebc') in 0.000845 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Assertions/LogScope using Guid(b1d8465ba1376b148bdab58965101f47) (DefaultImporter) -> (artifact id: 'aac2509859303379c698e7a61b119125') in 0.0008842 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Serialization using Guid(e12c4be6e89f459aa2826abba8c8d301) (DefaultImporter) -> (artifact id: '12311848e32b5195386023c20031c80a') in 0.0008323 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/DistributedAuthority using Guid(421e3306c97e10f47b9efb6101a998ee) (DefaultImporter) -> (artifact id: '1a2ad0e27fa95c7d3e205f441678f9c3') in 0.0008197 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestAssets using Guid(92e3104769da143888a712cdea27d950) (DefaultImporter) -> (artifact id: '1c339984e4f7b537284cfc59f8240800') in 0.0008452 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Prefabs using Guid(83133d71f2112db45ba626157c46e7f8) (DefaultImporter) -> (artifact id: '0a29e1e38a5812c7aa48bb193658d6d1') in 0.0009577 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers/Helpers using Guid(a3cb89150b8a4060b89a32725a8e267e) (DefaultImporter) -> (artifact id: '1c6550e824ea391f5fd50f57247dd2be') in 0.0009409 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Filters using Guid(c3de99f9efc582a48995bc8e8c2df418) (DefaultImporter) -> (artifact id: '6a3e6215aa297c9a4e3c7159efb1015c') in 0.0011474 seconds
+Start importing Packages/com.unity.burst/Runtime/Intrinsics/x86 using Guid(3413d06997203e50844bbf4eca32fce8) (DefaultImporter) -> (artifact id: '080781ea9cc8ae422dd286982a3187b7') in 0.0008468 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Transports using Guid(f4ecf3bb8c5654c1aae7f73d21e8c56e) (DefaultImporter) -> (artifact id: '4f39ffac2f997563c91f60fec6352365') in 0.0008295 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/TestRunner/Messages using Guid(256a0ca37fa972840bce7fca446e75e7) (DefaultImporter) -> (artifact id: '49c9fa09840fad3e17b412376a8dcf2a') in 0.000853 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Messaging using Guid(55531000b0344935b665541f089df60e) (DefaultImporter) -> (artifact id: '1fdd02b82fccbd77db1e56fb07b9aa8d') in 0.0008168 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/Views using Guid(c5535d742ea2e4941850b421f9c70a1f) (DefaultImporter) -> (artifact id: 'd8974548c2c7ab5d5ad7599c432a1bc7') in 0.0007945 seconds
+Start importing Packages/com.unity.transport/Runtime/Relay/Messages using Guid(f5bc3869f1e541f48bc0d29a8c18533b) (DefaultImporter) -> (artifact id: 'd6ffca962f3df7821a93e6b899d7fcad') in 0.0008095 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Transports/SinglePlayer using Guid(2673df68d03763c43bcce03e872b91e7) (DefaultImporter) -> (artifact id: '917aedb322bad7a47d885ac744b24a42') in 0.000843 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol/Data using Guid(3610673068254436ac90019f46e09f01) (DefaultImporter) -> (artifact id: 'edf71b33f3965ea27aa0f561aefe6dce') in 0.000826 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/NUnitExtension/Attributes using Guid(96c503bf059df984c86eecf572370347) (DefaultImporter) -> (artifact id: '2e346665254194df03f2d47ad0a2e81b') in 0.0008555 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Rpc using Guid(c6bfc9360d1b4fe495c54c1f3004bb39) (DefaultImporter) -> (artifact id: '8ac74cbe0e97f81fa9e00339aecda6ce') in 0.0008173 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestListBuilder using Guid(07ea0326ed848fb4489187cb58f96113) (DefaultImporter) -> (artifact id: 'c9ef4e1b8c0b54cbe4a5a11c696e4b78') in 0.0008088 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Runner using Guid(37888acc09d9ee848bf9559f06645c45) (DefaultImporter) -> (artifact id: 'ee1e527b3560111b8f9aa3c43ad7e9a9') in 0.0008116 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/TestHelpers using Guid(373f4b845bf73a9499610c3fc8780a83) (DefaultImporter) -> (artifact id: 'bdcbfa13d8a214a046fe68c073377161') in 0.0008411 seconds
+Start importing Packages/com.unity.burst/Runtime/Intrinsics/Arm using Guid(2893f6d998ac3104919ec7e11aa597cd) (DefaultImporter) -> (artifact id: '20456fafa43f13a05b05b1d9591955d2') in 0.0008309 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Physics using Guid(58745956b2a1e8346a48c5179cb247eb) (DefaultImporter) -> (artifact id: '32cbb5d91387ded03b001412ce4e9c94') in 0.0008103 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/TestListTreeView using Guid(68cb547af0187634aad591a09c01cd5b) (DefaultImporter) -> (artifact id: 'bcc7fabbc19415c35b0572cf2f2337a5') in 0.0015401 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/GUI/Controls using Guid(e88eef57957d4440c8a7ff2ef9dd3d97) (DefaultImporter) -> (artifact id: 'c4f64d42392877fbc9299e30e3929089') in 0.0012194 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Components using Guid(09f6601e441556642ab8217941b24e5c) (DefaultImporter) -> (artifact id: '012fb8fa41b8386fb8073ddaa55a35ec') in 0.0008542 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Data using Guid(4926c06156894939ba0a2680f1b0aa7a) (DefaultImporter) -> (artifact id: 'e85e5880a8fb926656c64ebb007116bd') in 0.0008141 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Controler using Guid(692c3422e37eee747a1a26444b7f1885) (DefaultImporter) -> (artifact id: 'd83c5cf4694e78fafffab46069b06fb4') in 0.0008243 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/Api/Analytics using Guid(891bb6b9f5094c36b59c3788e21c8213) (DefaultImporter) -> (artifact id: '7afc1f32db95c3782cc44b8be1b1fdd2') in 0.0008086 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/NetworkVariable/Serialization using Guid(d960ae6c5b8241aa9e2906b709095ea1) (DefaultImporter) -> (artifact id: 'e78164de83a843bfa58448ed72aafde0') in 0.0008349 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Messages using Guid(d9682e749d3efc642af54d789d9090a6) (DefaultImporter) -> (artifact id: '34a2da094325aea95250bbc91b3bacfc') in 0.0008127 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Serialization/MemoryStructures using Guid(0a4a44dfad228154db7945948c115efa) (DefaultImporter) -> (artifact id: '282620b71713eaf71785132a63b1d350') in 0.0008346 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Build using Guid(2a46bbc7e63044f498612ed996afa274) (DefaultImporter) -> (artifact id: '0f44313bab221981e0d601167a36eb42') in 0.0008119 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/NetworkObject using Guid(3a1f0974a98eaa1498ac39be872eeed4) (DefaultImporter) -> (artifact id: 'b96d635e1667407af1e62d723bd4d576') in 0.0008346 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Connection using Guid(6a87f9e5685b4895bd5a7936e6ac567f) (DefaultImporter) -> (artifact id: '20ff7f06a416d33fff8f210ff7cf4ec7') in 0.000859 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Profiling using Guid(6b613c8dd4ba7d046b62971a3cb631ed) (DefaultImporter) -> (artifact id: '4fcadb2cda1a53cce3e8891558c68490') in 0.0008009 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Commands using Guid(6b72875690e0f7343911e06af3145bd5) (DefaultImporter) -> (artifact id: 'f36e7cf57d57bd868768c4d06537389c') in 0.0008255 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/NetworkTransform using Guid(7b88072d3918a44268b5ed6910f6324e) (DefaultImporter) -> (artifact id: 'fce4a6541ba0fb6ce268b3f4b7654e23') in 0.0012367 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/NetworkVariable using Guid(7b4da27c6efa9684893f85f5d3ad80e6) (DefaultImporter) -> (artifact id: 'b9c1b0b95b8bef0ece6dded8af6c631a') in 0.000952 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Timing using Guid(db225cab5067aae4e8b7771af8a4183c) (DefaultImporter) -> (artifact id: 'cb78234551e6d31a7a86d4b08959c3c0') in 0.0008244 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestLaunchers/PlatformSetup using Guid(ebc4d20cc106cea49b1df1153f0b3b5e) (DefaultImporter) -> (artifact id: 'b557b5aa3ee3c1d394dd361be2918e20') in 0.0008642 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Components/Helpers using Guid(fbc8738cd4ff119499520131b7aa7232) (DefaultImporter) -> (artifact id: '0c06bdebd67da09b80fbfe050d03879d') in 0.0008522 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/NUnitExtensions/Attributes using Guid(0cb14878543cf3d4f8472b15f7ecf0e3) (DefaultImporter) -> (artifact id: '75903ed02331572f0967609c7b7f1e1c') in 0.0008216 seconds
+Start importing Packages/com.unity.mathematics/Tests/Tests/Shared using Guid(1d6d62c94d82bf748b95682fa88ef3b9) (DefaultImporter) -> (artifact id: '5089b55838d26600dfb09310e1a12a53') in 0.000813 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Callbacks using Guid(5d7f0d6acfced954682a89e7002c04d9) (DefaultImporter) -> (artifact id: '0dec5c1fe4d62597a6f06205aa5984cd') in 0.0008247 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks using Guid(6dba53789da15814387fa5b1445e81e0) (DefaultImporter) -> (artifact id: '72f33cfefcd167ac88b3efeb6da24af6') in 0.0008156 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/NetworkVar using Guid(ed3be13d96c34bc4b8676ce550cee041) (DefaultImporter) -> (artifact id: 'f90e7936b5d83a41963327b660aa88b7') in 0.0008248 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Messaging/Messages using Guid(fd834639d7f09614fa4f3296921871d8) (DefaultImporter) -> (artifact id: '97af09d24c1852557d541bcad340b596') in 0.0008076 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Components/Interpolator using Guid(8eb56856ab05d41fa9e422a92acbc109) (DefaultImporter) -> (artifact id: 'a5ba4c8757e2da34736d67756dfa316e') in 0.000849 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityTestProtocol/Messages using Guid(9ea154c33fd8466f973f004e5c962df7) (DefaultImporter) -> (artifact id: 'd8ce3e034bebd7e36b2b6ecc121483da') in 0.0008629 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Transports using Guid(be6919760502fc9419376258fd62ec0e) (DefaultImporter) -> (artifact id: '7b15175bf942bd9d2e0a6d3721278af9') in 0.0008266 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/Utils/MonoBehaviourTest using Guid(ce8da628f68c7594b8b9a597fa52db7b) (DefaultImporter) -> (artifact id: '2d38e1309f0ea79159d19d1fe0eb6c3d') in 0.0008143 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Helpers using Guid(1f398e1797944b5db4d3aa473629f46e) (DefaultImporter) -> (artifact id: '1a98dd32cbdb00a9a22faa7a310f3288') in 0.0012589 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRunner/Utils using Guid(1f5bbb88ca730434483440cbc0278ef6) (DefaultImporter) -> (artifact id: 'd5d79cd3d4288070e6bddcbfc9c58d29') in 0.0009957 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Timing using Guid(ff3d73d1a9b7596419b0f389d0219f31) (DefaultImporter) -> (artifact id: 'b223978f9299544f7a414ee968305c2c') in 0.0008108 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Player using Guid(94a6220ee1a442249702c9df66e0fe1b) (DefaultImporter) -> (artifact id: 'f827ae25f95ca0b2387aab13d0de9e87') in 0.0008657 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/TestHelpers/Components using Guid(19fbc3f43e13a9144a9c66c68a1c43c1) (DefaultImporter) -> (artifact id: 'fb38fbe7d51761613a683c745af5a1b3') in 0.0008254 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Scene using Guid(692476ac695e7b74a8d9eabd48862009) (DefaultImporter) -> (artifact id: 'c93fad50921024025a405a0a862090ff') in 0.000821 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Platform using Guid(d973b7805df545bdae3986ab72a6c2e8) (DefaultImporter) -> (artifact id: '20a6de28fd8aedef407457a6ca2d05cd') in 0.000818 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/TestRun/Tasks/Events using Guid(cca5935142d6c754f9ecdce1294f7079) (DefaultImporter) -> (artifact id: '1f81049cc8c4f238fec5f2b1ea887709') in 0.0008388 seconds
+Start importing Packages/com.unity.transport/Editor/Unity.Networking.Editor.asmdef using Guid(0061587d97f6fd341834706c19c90efa) (AssemblyDefinitionImporter) -> (artifact id: '6d61f2d2d7fa731f3c12de0a279cc2da') in 0.0026561 seconds
+Start importing Packages/com.unity.test-framework/Tests/TestNewCustomAssembly/TestNewCustomAssembly.asmdef using Guid(005d90528beb64e71b011a6207806ed5) (AssemblyDefinitionImporter) -> (artifact id: 'fdab9d5d4dfc6a2d471dd347f8a4173e') in 0.0026731 seconds
+Start importing Packages/com.unity.mathematics/Tests/Unity.Mathematics.Tests.asmdef using Guid(904d80dccad704a3f95e42bd0ad5d960) (AssemblyDefinitionImporter) -> (artifact id: '83da058a45d0931d86d85312db6af234') in 0.0029593 seconds
+Start importing Packages/com.unity.test-framework.performance/Runtime/Unity.PerformanceTesting.asmdef using Guid(c0dd0d10738d4ad4a9de57c559d0ca1b) (AssemblyDefinitionImporter) -> (artifact id: 'c2f2dd64096bf6690291e63e9be8d050') in 0.0030188 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/Unity.Collections.asmdef using Guid(e0cd26848372d4e5c891c569017e11f1) (AssemblyDefinitionImporter) -> (artifact id: '7f0a8b2f27dfe32928c382e08c6aaf28') in 0.0028315 seconds
+Start importing Packages/com.unity.collections/DocCodeSamples.Tests/DocCodeSamples.Tests.asmdef using Guid(d1fecb7e41996c7468b18df518b721d9) (AssemblyDefinitionImporter) -> (artifact id: '1a8619bbc01a5900ee57a31b93035af9') in 0.0029208 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics.Editor/Unity.Mathematics.Editor.asmdef using Guid(329b4ccd385744985bf3f83cfd77dfe7) (AssemblyDefinitionImporter) -> (artifact id: '1973905c62ef572f27533f2f433032d1') in 0.0027967 seconds
+Start importing Packages/com.unity.transport/Runtime/Unity.Networking.Transport.asmdef using Guid(f2d49d9fa7e7eb3418e39723a7d3b92f) (AssemblyDefinitionImporter) -> (artifact id: '66908efd5cd693e9d0a7c3023969fa62') in 0.0033795 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Runtime/Unity.Netcode.Runtime.asmdef using Guid(1491147abca9d7d4bb7105af628b223e) (AssemblyDefinitionImporter) -> (artifact id: '4f44d08fe59a75d9787f7411a09fc105') in 0.0030206 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/Unity.Collections.PerformanceTests.asmdef using Guid(64222b0d0713a412f92762e2fccd795a) (AssemblyDefinitionImporter) -> (artifact id: '85687e5429e2e22bffc7a464564f3a88') in 0.0032888 seconds
+Start importing Packages/com.unity.burst/Runtime/Unity.Burst.asmdef using Guid(2665a8d13d1b3f18800f46e256720795) (AssemblyDefinitionImporter) -> (artifact id: '85eefb398227b4dd1c2deef7bd0db3fa') in 0.0031995 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Editor/Unity.Collections.Editor.asmdef using Guid(c668b7a00ffe56a498ddb1fc9f96f4e6) (AssemblyDefinitionImporter) -> (artifact id: '6bc15c8fa61aa95b440c3e8be43f6378') in 0.0026146 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Unity.Netcode.Editor.Tests.asmdef using Guid(072b82e2b7c1dcf439827d3fbc4f52a1) (AssemblyDefinitionImporter) -> (artifact id: '7472a6bff16914a98f0fe20ec5d747d2') in 0.0029862 seconds
+Start importing Packages/com.unity.test-framework/UnityEngine.TestRunner/UnityEngine.TestRunner.asmdef using Guid(27619889b8ba8c24980f49ee34dbb44a) (AssemblyDefinitionImporter) -> (artifact id: '4e99211f6fa79279dcc82bfb5cb90702') in 0.0029438 seconds
+Start importing Packages/com.unity.burst/Editor/Unity.Burst.Editor.asmdef using Guid(b75d3cd3037d383a8d1e2f9a26d73d8a) (AssemblyDefinitionImporter) -> (artifact id: 'e46244b77da178d6ef504f177967ff9d') in 0.0033405 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Unity.Mathematics.asmdef using Guid(d8b63aba1907145bea998dd612889d6b) (AssemblyDefinitionImporter) -> (artifact id: '6e50b0b6076b0521e9640933c3861a6b') in 0.0030787 seconds
+Start importing Packages/com.unity.test-framework/UnityEditor.TestRunner/UnityEditor.TestRunner.asmdef using Guid(0acc523941302664db1f4e527237feb3) (AssemblyDefinitionImporter) -> (artifact id: 'a37885b78cc3bc346b8ba1ba7dd76b0c') in 0.0033795 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/Tests/Editor/Unity.Nuget.Mono-Cecil.Editor.Tests.asmdef using Guid(aaf6804a66b394e9b8c133f80fc0c3e3) (AssemblyDefinitionImporter) -> (artifact id: 'da68f2703bc1ca23075f378c49f2fbf2') in 0.0032318 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.CodeGen/Unity.Collections.CodeGen.asmdef using Guid(8baa6eabecd47164e94a1eb92b18f394) (AssemblyDefinitionImporter) -> (artifact id: '846177d53e146c4c5e8e8f20dc245d31') in 0.0031081 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/Unity.Collections.Tests.asmdef using Guid(ebbea1c70c20149eea64c53647a70872) (AssemblyDefinitionImporter) -> (artifact id: '3baf4d90a5e8be9292666bcf4bb210a8') in 0.0029438 seconds
+Start importing Packages/com.unity.burst/Unity.Burst.CodeGen/Unity.Burst.CodeGen.asmdef using Guid(9c6dda6c7922c624cb7ea9a7f1c7d54a) (AssemblyDefinitionImporter) -> (artifact id: 'eb3bc11260a8fcd65d70d890e37dcb3e') in 0.002928 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Runtime/Unity.Netcode.Runtime.Tests.asmdef using Guid(0d0243c226d5dab4fb5d34006a1ad53b) (AssemblyDefinitionImporter) -> (artifact id: '31c36cfc0cc1b63a59cc49c0760e3562') in 0.0033551 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests.Playmode/Unity.Collections.Tests.Playmode.asmdef using Guid(5e96082520aa86a458e400b89afe93a4) (AssemblyDefinitionImporter) -> (artifact id: '65c569c38afdbfab5216345d05358d3d') in 0.0031796 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/PackageChecker/Unity.Netcode.PackageChecker.Editor.asmdef using Guid(de64d7f9ca85d4bf59c8c24738bc1057) (AssemblyDefinitionImporter) -> (artifact id: '60b5f227a635d1b62456374488529bf4') in 0.0029553 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/CodeGen/Unity.Netcode.Editor.CodeGen.asmdef using Guid(fe4fa159f4a96442ba22af67ddf20c65) (AssemblyDefinitionImporter) -> (artifact id: 'd3a28f71b06a02477563aa78f32cce41') in 0.0030526 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.BurstCompatibilityGen/Unity.Collections.BurstCompatibilityGen.asmdef using Guid(4f5c0c83dfd6a0743834baba2b4de79e) (AssemblyDefinitionImporter) -> (artifact id: '505feba69963f786b63bdb543f411c0d') in 0.0029859 seconds
+Start importing Packages/com.unity.test-framework.performance/Editor/Unity.PerformanceTesting.Editor.asmdef using Guid(9f843d4b38153f04b9cee0502d568525) (AssemblyDefinitionImporter) -> (artifact id: '6d2e8d0f852b16c97ddef5690b9603f2') in 0.0034325 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Editor/Unity.Netcode.Editor.asmdef using Guid(9f4f5bf029cebb64f983b7bdc29f62a1) (AssemblyDefinitionImporter) -> (artifact id: 'ce7e602ee03e39c55294be9b7b5690e7') in 0.0031467 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests.Internal/Unity.Collections.PerformanceTests.Internal.asmref using Guid(e064d25778ff3b249a575bb25f2eaf3e) (AssemblyDefinitionReferenceImporter) -> (artifact id: 'e570bbcc5979b1f9c0df80f9aef6e44f') in 0.0033703 seconds
+Start importing Packages/com.unity.burst/Runtime/Editor/Unity.Burst.ForEditor.asmref using Guid(268a64be2367b3248a24f317d458861a) (AssemblyDefinitionReferenceImporter) -> (artifact id: '591b7b5414723d61248373c21d2cf837') in 0.0032539 seconds
+Start importing Packages/com.unity.modules.ui/package.ModuleCompilationTrigger using Guid(51fa60bb2bd1e5bc74e8cc95a7bfd5b7) (DefaultImporter) -> (artifact id: '237e32f9541121b786ca4b06eace0dfe') in 0.0405018 seconds
+Start importing Packages/com.unity.modules.hierarchycore/package.ModuleCompilationTrigger using Guid(d104359075a97392b803d3d5aebc77f7) (DefaultImporter) -> (artifact id: '5f087c93c58d9b1c35f89c539ed3a98d') in 0.0011958 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.ModuleCompilationTrigger using Guid(830a36a23cf3ab1e61fa47940a6dc35e) (DefaultImporter) -> (artifact id: 'ee0f0c801f95c19382d8b454dc7586e1') in 0.0010486 seconds
+Start importing Packages/com.unity.modules.audio/package.ModuleCompilationTrigger using Guid(042dc296246916648e55a43d0eeb2036) (DefaultImporter) -> (artifact id: '93cfeb7be8bf6df4dc4fc167223dc2d5') in 0.0011388 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.ModuleCompilationTrigger using Guid(e6a135e3ea9cb46795d1b0e05ac3e1e5) (DefaultImporter) -> (artifact id: '8d26f1c211bce77f7cf17eccccd57b0d') in 0.0011144 seconds
+Start importing Packages/com.unity.modules.uielements/package.ModuleCompilationTrigger using Guid(8a752aaaadd2410dd9a84e01c1bace9f) (DefaultImporter) -> (artifact id: 'ae37e7f0f1483578fc0d8d28fd17e0e2') in 0.0010267 seconds
+Start importing Packages/com.unity.modules.animation/package.ModuleCompilationTrigger using Guid(db8e609a39b9b231fccc54e5fa4cbd1b) (DefaultImporter) -> (artifact id: '76194af19b6b83e46d258b902c79f26f') in 0.0011012 seconds
+Start importing Packages/com.unity.modules.physics/package.ModuleCompilationTrigger using Guid(5c1ee4056d0ac7ad3c5a16597fcaa38a) (DefaultImporter) -> (artifact id: '288b7a03d6481d4e92cee0ae908758ad') in 0.0013579 seconds
+Start importing Packages/com.unity.modules.screencapture/package.ModuleCompilationTrigger using Guid(cd561f5f687aed43bf280c27a84f79e3) (DefaultImporter) -> (artifact id: '9675ccd07d8427f33d815eef637fd3c3') in 0.0011147 seconds
+Start importing Packages/com.unity.modules.imgui/package.ModuleCompilationTrigger using Guid(be13c398521e3c1ad21fb9da30ab2ab6) (DefaultImporter) -> (artifact id: 'ea0574aa05344c7e80357502346d73fc') in 0.0011296 seconds
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.181 seconds
+Domain Reload Profiling: 5985ms
+	BeginReloadAssembly (379ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (38ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (154ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (4335ms)
+		LoadAssemblies (3926ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (529ms)
+			TypeCache.Refresh (514ms)
+				TypeCache.ScanAssembly (505ms)
+			BuildScriptInfoCaches (12ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1181ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1031ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (39ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (730ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Start importing Library/BuildPlayer.prefs using Guid(00000000000000005000000000000000) (DefaultImporter) -> (artifact id: '083d37eb6b0e82b8f5c1ec86344d848d') in 0.0093937 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/NativeText.tt using Guid(50504580bca9eb0409fcceea1af68eb5) (DefaultImporter) -> (artifact id: 'a5109bcf497466eced9f00ce7e1e162b') in 0.0039623 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/FixedList.tt using Guid(f16da17e34bf5f149a196c3f6b32e37f) (DefaultImporter) -> (artifact id: 'b0d35de269c5038227fa7d1e35e21ec0') in 0.0020224 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/FixedStringFormat.tt using Guid(059659011adc4f67a43b9d9bcc5dfd01) (DefaultImporter) -> (artifact id: 'c2bf2f25fd87d9e9e655855a1a78df75') in 0.0009706 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/NativeSortTests.tt using Guid(175a9e4a17bf01748b02c5c1c653d091) (DefaultImporter) -> (artifact id: '48786ca6fcdf4c10dffeb4bcc9a82c22') in 0.0009542 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/FixedListTests.tt using Guid(775a8d1badc640e45a6030c3822a83d7) (DefaultImporter) -> (artifact id: 'b6f53d34cbfd07c22ecf5258a312e45f') in 0.001033 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/FixedString.tt using Guid(0a845769eb1dc4f459f64e5c840d07de) (DefaultImporter) -> (artifact id: '90f88b549fef6887d60185cb9ee8b627') in 0.0010788 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests.Playmode/FixedListPlayModeTests.tt using Guid(6a88e2cd1798bb445bc5517141684031) (DefaultImporter) -> (artifact id: '6864a3673eab7794683583d65b588122') in 0.0010556 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/FixedStringSizedTests.tt using Guid(0be05385fc513c143a5b5249b7ad6211) (DefaultImporter) -> (artifact id: 'a06b9c84b7d3325c563d6da495050ce2') in 0.0010309 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/UnsafeParallelHashSetExtensions.tt using Guid(dbd3ca1753e44d04dbf3e27c3cfa4a1b) (DefaultImporter) -> (artifact id: '2450845c49fc2915713c347301baf1c3') in 0.0011096 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/FixedStringFormatMethods.tt using Guid(0cdef7b1946241588e9a3b52426940e4) (DefaultImporter) -> (artifact id: '4aaec8cf46a2ac790c1ffb0424c948f1') in 0.0012585 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/NativeParallelHashSetTests.tt using Guid(edf89c00aa475ae48a7726b87fc0f00c) (DefaultImporter) -> (artifact id: '80855216be0f0b58845ccbe35203f4dc') in 0.0011884 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.Tests/NativeHashSetTests.tt using Guid(bead43d474a87b742a2b136a8b41e26b) (DefaultImporter) -> (artifact id: 'd77850a3bcfba80d2c1d63a52b83c311') in 0.0009782 seconds
+Start importing Packages/com.unity.collections/Unity.Collections/NativeParallelHashSetExtensions.tt using Guid(6f9fa81af98728e4f8a0db3762124ff9) (DefaultImporter) -> (artifact id: '72a334b9489f4089aca6e542c7265419') in 0.0009835 seconds
+Start importing Assets/PolyOne/Free Stickman/Scene/Free Stickman - Demo.unity using Guid(03db3439239fdf64d9f5a3c363dab915) (DefaultImporter) -> (artifact id: '10fa1512409cbdfa2beac54d748e3dbf') in 0.0009485 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Noise/README using Guid(16687ba1ea1804a9fb7cb7c2410eab23) (DefaultImporter) -> (artifact id: '2929125107863164c206a89898b66aa5') in 0.000976 seconds
+Start importing Packages/com.unity.mathematics/Unity.Mathematics/Noise/LICENSE using Guid(e8895079ca68e498482a3075d7e34508) (DefaultImporter) -> (artifact id: '2ccf915d0b12a895d154feb6c9e1bfa4') in 0.0009831 seconds
+Start importing Packages/com.unity.netcode.gameobjects/Tests/Editor/Build/BuildTestScene.unity using Guid(d45c09a54b1da466ab6c385ee45fd3e4) (DefaultImporter) -> (artifact id: '797d0214a51df86a095065f2dce6045c') in 0.0010806 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/Unity.PerformanceTesting.Benchmark/PerformanceTestFrameworkOutput.png using Guid(0175a7523f9f1754ca406f92afcfcbc6) (TextureImporter) -> (artifact id: '6b364d2261f085a4807c437200b3cf5a') in 0.0314833 seconds
+Start importing Assets/PolyOne/Free Stickman/Texture/T_Stickmans_Color.png using Guid(f1c82a102637cdf40b97c2644bd3f105) (TextureImporter) -> (artifact id: '17182b20130e529a5e5d851ff79a04a5') in 0.4847586 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/PerformanceTestFrameworkOutputListAdd.png using Guid(a6ecd2aa79759e64ba59ab5f51d661ac) (TextureImporter) -> (artifact id: '5db8068c14634a88aa77ea97ca19176c') in 0.016734 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/PerformanceTestFrameworkOutputFixedSize.png using Guid(079c3d43b74823a41bb33198b8221c23) (TextureImporter) -> (artifact id: '72586b4715d68e84f90bbdadb6ec2e28') in 0.0286741 seconds
+Start importing Packages/com.unity.test-framework.performance/Editor/TestReportGraph/TestReportShader.shader using Guid(c7715b638c6f5c849a6ec12234ae264c) (ShaderImporter)Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+ -> (artifact id: 'ec2edf9f672d0c0fcebb61034f01323a') in 0.2923761 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Yelling.anim using Guid(71ff4323e8b09ca46a56dd76ceae394e) (NativeFormatImporter) -> (artifact id: 'dec88e43625a9529f917606c94edee52') in 0.0310489 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Swimming.anim using Guid(151bf65d4ee625b4ca5d5d8ff89e2c64) (NativeFormatImporter) -> (artifact id: 'b786ec58ca580aa5ae1d3f9087c97c4c') in 0.0203084 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Jumping Up.anim using Guid(35c7bfc9449698741a173316fbb1f0b1) (NativeFormatImporter) -> (artifact id: '7976edfdd3ef0faf8db1fb51862cd92c') in 0.0089706 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Idle.anim using Guid(a6d38a0ddbddc584981ce49713b43b93) (NativeFormatImporter) -> (artifact id: '3a70786713dbad59c6b4e9dfdaafcb87') in 0.0202055 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Run Fast.anim using Guid(274fe0147c482fc4d9577e71db835b85) (NativeFormatImporter) -> (artifact id: '9a0eee49a01ae80641cd8a4c9e50bba2') in 0.0107255 seconds
+Start importing Assets/PolyOne/Free Stickman/Materials/Plane_M.mat using Guid(e89e844ec1f170945952097b22e0f656) (NativeFormatImporter) -> (artifact id: '90fc36a37bc81f2e849bc290153c3f6c') in 0.0056167 seconds
+Start importing Assets/PolyOne/Free Stickman/Materials/Stickman_M.mat using Guid(59fcc24db00037d4992507efebc4a60c) (NativeFormatImporter) -> (artifact id: '97be3f43d334e43d2fe210a84cb1f0c9') in 0.0035771 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Run.anim using Guid(9cf083f76e0f79741ad4d9a89fa74b11) (NativeFormatImporter) -> (artifact id: '86ec701aab382211fc9c1febfc78fb2b') in 0.0136026 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Sitting.anim using Guid(ed7feb55c9c243c46874fdee86757818) (NativeFormatImporter) -> (artifact id: 'bd5d1e0577cce8c459d1651bb25b23c8') in 0.0299749 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Walk.anim using Guid(dfddfcf9f36a5934e8619cfa6905d4a9) (NativeFormatImporter) -> (artifact id: 'ead061b734e1da54e27bf927fc141c7c') in 0.0113529 seconds
+Start importing Assets/PolyOne/Free Stickman/Model/Free Pack - Stick Man.fbx using Guid(4156215c5e6d2734283fdb349e5032df) (FBXImporter) -> (artifact id: 'a317f1d7c8bb27a0828027d31517b85f') in 0.821899 seconds
+Start importing Assets/PolyOne/Free Stickman/Model/SM_Plane.fbx using Guid(a3c79b517b8516e48afb4b88d00b9c0f) (FBXImporter) -> (artifact id: 'ccee1222621f0d41534a483000ccd484') in 0.0436659 seconds
+Start importing Assets/PolyOne/Free Stickman/Animation/Controler/Stickman_Controler.controller using Guid(7dcc7ed1dbec3c1478847df79f8a8a86) (NativeFormatImporter) -> (artifact id: '4776c34baf09d02dbd0ebf68992781d9') in 0.0068853 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.json using Guid(40bf3cec17fa0b49fe04443c8332d638) (PackageManifestImporter) -> (artifact id: '4c54406cdf6f27a0dfd74653ac191550') in 0.0030812 seconds
+Start importing Packages/com.unity.burst/package.json using Guid(60714b3a36613ab2918a1439869a826f) (PackageManifestImporter) -> (artifact id: '0b87196a3ec47d3aed6daae301f57984') in 0.003428 seconds
+Start importing Packages/com.unity.modules.screencapture/package.json using Guid(80beef77cb19e713c7c2d481b65ed485) (PackageManifestImporter) -> (artifact id: '2f4796478e898a299d67d69a4e932b6a') in 0.0038306 seconds
+Start importing Packages/com.unity.test-framework.performance/package.json using Guid(b030b7e8a4c531241b496403efc884ab) (PackageManifestImporter) -> (artifact id: '600eed6c640081ce0f5bf982d73379fb') in 0.0037869 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.LowLevel.ILSupport/README.txt using Guid(11246cfa909f81542b920bd109592bf5) (TextScriptImporter) -> (artifact id: '1b58fb7926fe33e24c66b8ab16c29834') in 0.004666 seconds
+Start importing Packages/com.unity.transport/ValidationExceptions.json using Guid(51633789120c7e340bc779650d902b83) (TextScriptImporter) -> (artifact id: '0da3e4c514d9a13b27c581cd5ceede45') in 0.0037639 seconds
+Start importing Packages/com.unity.ext.nunit/package.json using Guid(8143d3a8390f2c64685e3bc272bd9e90) (PackageManifestImporter) -> (artifact id: 'b3b8f0f121831b39f23fd68d5d301926') in 0.0042416 seconds
+Start importing Packages/com.unity.modules.imgui/package.json using Guid(42fe78c8fe682715a2cb531422e6ccb3) (PackageManifestImporter) -> (artifact id: 'b643c636c8e55776455f8adce1983951') in 0.0034422 seconds
+Start importing Packages/com.unity.test-framework.performance/ValidationExceptions.json using Guid(a23a55c69f9544b56a85639e7258ea1d) (TextScriptImporter) -> (artifact id: '0de6bb025ea649b84fc90771cdd733ed') in 0.0033035 seconds
+Start importing Packages/com.unity.mathematics/package.json using Guid(d34d0af25c21141a98c0cf3c0066444f) (PackageManifestImporter) -> (artifact id: '4f8aaef6e675f0d139584cd98f31bbcf') in 0.0039224 seconds
+Start importing Packages/com.unity.burst/ValidationExceptions.json using Guid(f383c015504b380698ba4a8681b1223e) (TextScriptImporter) -> (artifact id: 'd7164317e9bba999a6db22150e9b8517') in 0.00334 seconds
+Start importing Packages/com.unity.burst/CHANGELOG.md using Guid(544e4fbf839e39e1b693958db86e8cc8) (TextScriptImporter) -> (artifact id: 'de9546e1d48680b09a90b17bb7644c67') in 0.0033689 seconds
+Start importing Packages/com.unity.ext.nunit/CHANGELOG.md using Guid(f49bbe06ffa5ae24abe32abdab430c24) (TextScriptImporter) -> (artifact id: 'fceecea86d3291d57dee7acd6734d35a') in 0.0036468 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.json using Guid(953fab16d15d5885b3600fcd6388b2ad) (PackageManifestImporter) -> (artifact id: '4914195fadd462954a635b65250787ed') in 0.0031054 seconds
+Start importing Packages/com.unity.collections/CHANGELOG.md using Guid(a5d815866ec304e56b03ec5cfc5f8b0a) (TextScriptImporter) -> (artifact id: '76ad7a7954281251f6c793308562447a') in 0.0037658 seconds
+Start importing Packages/com.unity.mathematics/CHANGELOG.md using Guid(56de866d5032f461baa43decd9ce3bd8) (TextScriptImporter) -> (artifact id: 'c915c18a00b5a08c993883945607100d') in 0.0036132 seconds
+Start importing Packages/com.unity.collections/LICENSE.md using Guid(568f02fe7676e4d659782d6038df91de) (TextScriptImporter) -> (artifact id: 'd65e4ff8f611b581202afa9dfb67221e') in 0.0039011 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/README.md using Guid(86abcf43c46cd3743bb775a4682f2d1d) (TextScriptImporter) -> (artifact id: '313554527ad309fd74494e9fa26f1882') in 0.0038372 seconds
+Start importing Packages/com.unity.test-framework/CHANGELOG.md using Guid(d691174143fd3774ba63d7c493633b99) (TextScriptImporter) -> (artifact id: '042e5d077a319e13cd83b80ccc9d2b2b') in 0.0033918 seconds
+Start importing Packages/com.unity.test-framework/package.json using Guid(d6a2e6e4803de7b43baacdc355fc144d) (PackageManifestImporter) -> (artifact id: 'b4c291a7b646fefb4f0c6f571829a42c') in 0.0036544 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/package.json using Guid(17a4fd582bf2d47479cf5c1508ca82c6) (PackageManifestImporter) -> (artifact id: '7d8277172f9172650445d26e2efb1263') in 0.0039876 seconds
+Start importing Packages/com.unity.mathematics/LICENSE.md using Guid(a7f87992cd1d44040ae42b05e5fbdaa5) (TextScriptImporter) -> (artifact id: 'dcb480f55b9e03877084c202f58984ab') in 0.0037591 seconds
+Start importing Packages/com.unity.burst/Third Party Notices.md using Guid(28c762070e0d3359b18a59f9402d5013) (TextScriptImporter) -> (artifact id: '0594e0b44a72c47bdccb3985fe019f76') in 0.004902 seconds
+Start importing Packages/com.unity.test-framework.performance/Third Party Notices.md using Guid(682cbcd3b2e7545e2bbc6306016e7bb7) (TextScriptImporter) -> (artifact id: '56427e1b4ac5622fb901fa78006ce993') in 0.0036489 seconds
+Start importing Packages/com.unity.netcode.gameobjects/LICENSE.md using Guid(a850895ba88aa114f804fefa31faf4d2) (TextScriptImporter) -> (artifact id: 'f54fcdd4063816679e94406e395d5e8d') in 0.0034652 seconds
+Start importing Packages/com.unity.netcode.gameobjects/CHANGELOG.md using Guid(d8f80d04925759d41a7bbee0259b3c39) (TextScriptImporter) -> (artifact id: '7be5b7ff32d6de7062be8e8e6b50b982') in 0.0032919 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/Third Party Notices.md using Guid(192a998b912484856a34120268cfbfc9) (TextScriptImporter) -> (artifact id: 'e07d49955e23fcc39e799189a37025ad') in 0.0043194 seconds
+Start importing Packages/com.unity.transport/package.json using Guid(391ba20ad5cd61544945bad267a318cf) (PackageManifestImporter) -> (artifact id: '7784d79b230bb6c4f45753179a00965a') in 0.0043618 seconds
+Start importing Packages/com.unity.modules.audio/package.json using Guid(e9df95f53f1c1d0c9199e235d6c42b50) (PackageManifestImporter) -> (artifact id: '14bdb854ae6daae762f5873a0a889a4a') in 0.0050354 seconds
+Start importing Packages/com.unity.ext.nunit/LICENSE.md using Guid(f91a00d2dca52b843b2d50ccf750737d) (TextScriptImporter) -> (artifact id: '55298590a2352299e08e2ff1f27aa1b0') in 0.0036368 seconds
+Start importing Packages/com.unity.modules.physics/package.json using Guid(1a4266815e998967becf686f9c71f0a6) (PackageManifestImporter) -> (artifact id: '4fbeefd29956a8cb2b920ec02d72eda6') in 0.0032517 seconds
+Start importing Packages/com.unity.burst/LICENSE.md using Guid(3adebabc9c53348aab08029333dba930) (TextScriptImporter) -> (artifact id: 'd264b669ea15005bcef2308f8066e86e') in 0.00375 seconds
+Start importing Packages/com.unity.netcode.gameobjects/README.md using Guid(7a8193086d1cd7d4dadc6a324430350b) (TextScriptImporter) -> (artifact id: 'd83c1172b6932c18b7b80df4ec1a3421') in 0.0036749 seconds
+Start importing Packages/com.unity.modules.hierarchycore/package.json using Guid(9b1a5759726ef9d39a0ab82047b615f1) (PackageManifestImporter) -> (artifact id: '2c156e03cb13bcc2a06b8c9b0a7a8ac4') in 0.0038052 seconds
+Start importing Packages/com.unity.test-framework.performance/CHANGELOG.md using Guid(5cb0d418e2eda6f4a8ebfe6910c17dd4) (TextScriptImporter) -> (artifact id: '3436c06b2726384414a57b49a5354c10') in 0.003265 seconds
+Start importing Packages/com.unity.test-framework.performance/LICENSE.md using Guid(9c8887056eaaa7e4888ca0131e2892da) (TextScriptImporter) -> (artifact id: '94c44230087ad053bedd3bffe6bba333') in 0.0034514 seconds
+Start importing Packages/com.unity.netcode.gameobjects/package.json using Guid(1d54835385782194a91c301198674dd8) (PackageManifestImporter) -> (artifact id: 'f17fac18ef5c843fec9570baa656f50c') in 0.0038273 seconds
+Start importing Packages/com.unity.ext.nunit/README.md using Guid(5da62a0c1c5218c4aa16b74546a7822d) (TextScriptImporter) -> (artifact id: 'ebd2415c4602e9e8df3bcf5433f75a5e') in 0.0039974 seconds
+Start importing Packages/com.unity.collections/package.json using Guid(bd605698a338c4de88bb5b3c4632af68) (PackageManifestImporter) -> (artifact id: '7259b18c7740ce0b5568a424fd97c79a') in 0.0036069 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/CHANGELOG.md using Guid(1eb7e6f92b1d7d64ba0a48ea751728f3) (TextScriptImporter) -> (artifact id: '4c1390cdc63d6dac699fcaaee8295b96') in 0.003976 seconds
+Start importing Packages/com.unity.collections/Unity.Collections.PerformanceTests/Unity.PerformanceTesting.Benchmark/README.md using Guid(2e3a7e16dc0bd2346a2514dd143105a9) (TextScriptImporter) -> (artifact id: '2d8ec273cd61e627d91d5aab903147f7') in 0.0035024 seconds
+Start importing Packages/com.unity.test-framework/LICENSE.md using Guid(3ec7596410385054a9e0bc90377fbe63) (TextScriptImporter) -> (artifact id: '0186e104071661cdf600f060f6e90c25') in 0.0033967 seconds
+Start importing Packages/com.unity.mathematics/ValidationExceptions.json using Guid(5ed727127196a4ecc90e24e2cd7af338) (TextScriptImporter) -> (artifact id: '4cc76c19a2de3daa0998756408ae203b') in 0.0030905 seconds
+Start importing Packages/com.unity.modules.animation/package.json using Guid(7ef8348b8ea834d7e1bc214b07f7fb87) (PackageManifestImporter) -> (artifact id: '0ce165297b0905ed3c714c8d81c161e8') in 0.0033189 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/README.md using Guid(beaa90bac8bb70d439d582bca35465cb) (TextScriptImporter) -> (artifact id: 'ff3829100b7fb7af99a5e40096540b02') in 0.0032592 seconds
+Start importing Packages/com.unity.transport/LICENSE.md using Guid(dee4a72ac87dbbc43b3543eeca58fbe4) (TextScriptImporter) -> (artifact id: 'ee97b70fe72d765f81ee0f6281cd6ae8') in 0.0049342 seconds
+Start importing Packages/com.unity.collections/pvpExceptions.json using Guid(fee59c2b2318a7e4fa7a2c2af28d9553) (TextScriptImporter) -> (artifact id: 'b3fc5991a944805a1264cd70468482ad') in 0.0044039 seconds
+Start importing Packages/com.unity.burst/Unity.Burst.Unsafe.xml using Guid(1f35a383fc36434aaf9e13a75fba3b24) (TextScriptImporter) -> (artifact id: 'ff3d38efe50ba85b8e613e8b40a302c6') in 0.0043185 seconds
+Start importing Packages/com.unity.transport/CHANGELOG.md using Guid(2f10a9a833f64e641a5733d67911a362) (TextScriptImporter) -> (artifact id: '033ac4e6ac4e3ea5e411dee78c8e5214') in 0.0046724 seconds
+Start importing Packages/com.unity.modules.uielements/package.json using Guid(4f0f9b9f3ed97ad2b9ba8f1a8e4666c2) (PackageManifestImporter) -> (artifact id: 'b4bf06aa21c6a6487308088a12a0a110') in 0.0037695 seconds
+Start importing Packages/com.unity.collections/ValidationExceptions.json using Guid(6fe576033d6a2424c888d599967457a2) (TextScriptImporter) -> (artifact id: 'b8a1a3c61391e93450a34b7ee0eb7ab9') in 0.0037619 seconds
+Start importing Packages/com.unity.nuget.mono-cecil/LICENSE.md using Guid(9fc87c3ee46f3b34e97e18e4fcac8151) (TextScriptImporter) -> (artifact id: '13db5c1c52a2323cebee3d982604db8f') in 0.0039221 seconds
+Start importing Packages/com.unity.collections/README.md using Guid(af5aad29a2c56fd449428c9041fc68bb) (TextScriptImporter) -> (artifact id: 'abc237ae162c991a85f60885f7f75ab1') in 0.0038076 seconds
+Start importing Packages/com.unity.modules.ui/package.json using Guid(bfd567a3d1631a761bca9e99fa53d86d) (PackageManifestImporter) -> (artifact id: 'b6a9b41c4f747864b57f61357f87e39b') in 0.0038566 seconds
+Start importing Packages/com.unity.ext.nunit/Third Party Notices.md using Guid(bfcb3ba499f7d452b92d9a9cc3378788) (TextScriptImporter) -> (artifact id: 'a0ad95160bf24b81a3492900b4dce76e') in 0.0032384 seconds
+Start importing Assets/PolyOne/Free Stickman/Prefabs/SM_Plane.prefab using Guid(fa8851cbaabf1f840916c351560de0b4) (PrefabImporter) -> (artifact id: '9732d4304433e6e1d0e6cce1683baf77') in 0.005984 seconds
+Start importing Assets/PolyOne/Free Stickman/Prefabs/Free Pack - Stick Man.prefab using Guid(8fba94173e2a97041a18861de4fdcc9c) (PrefabImporter) -> (artifact id: 'a957de6bc6269a9169bb404b5911aff6') in 0.0080922 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Start importing Assets/DefaultNetworkPrefabs.asset using Guid(d90f8224649fd494293f60ca58083d8a) (NativeFormatImporter) -> (artifact id: 'c2753cf3aab7547e5094684495a4ec6b') in 0.0038902 seconds
+Start importing Assets/DefaultNetworkPrefabs.asset using Guid(d90f8224649fd494293f60ca58083d8a) (NativeFormatImporter) -> (artifact id: 'c2753cf3aab7547e5094684495a4ec6b') in 0.0030047 seconds
+Loading style catalogs (6)
+	StyleSheets/Extensions/base/common.uss
+	UIPackageResources/StyleSheets/Default/Variables/Public/common.uss
+	StyleSheets/Northstar/common.uss
+	StyleSheets/Extensions/fonts/inter.uss
+	StyleSheets/Extensions/base/dark.uss
+	UIPackageResources/StyleSheets/Default/Northstar/Palette/dark.uss
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=348f5d71816d22d45ad077e36e41e819): Total: 12.175 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=344 (actual=344, local cache=0, cache server=0)
+		Asset DB Process Time: managed=60 ms, native=4013 ms
+		Asset DB Callback time: managed=463 ms, native=569 ms
+		Scripting: domain reloads=1, domain reload time=4808 ms, compile time=2237 ms, other=21 ms
+		Project Asset Count: scripts=249, non-scripts=94
+		Asset File Changes: new=1, changed=2, moved=0, deleted=0
+		Scan Filter Count: 2
+	InvokeCustomDependenciesCallbacks: 0.003ms
+	InvokePackagesCallback: 17.290ms
+	ApplyChangesToAssetFolders: 0.878ms
+	Scan: 102.949ms
+	OnSourceAssetsModified: 1.900ms
+	CategorizeAssetsWithTransientArtifact: 11.201ms
+	ProcessAssetsWithTransientArtifactChanges: 18.408ms
+	CategorizeAssets: 3.599ms
+	ImportOutOfDateAssets: 3819.785ms (-1049.421ms without children)
+		ImportManagerImport: 2629.888ms (19.191ms without children)
+			ImportInProcess: 2609.221ms
+			UpdateCategorizedAssets: 1.476ms
+		CompileScripts: 2237.051ms
+		ReloadNativeAssets: 0.018ms
+		UnloadImportedAssets: 0.788ms
+		ReloadImportedAssets: 0.052ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.134ms
+		InitializingProgressBar: 0.028ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 1.244ms
+	PostProcessAllAssets: 1075.090ms
+	Hotreload: 3.398ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.067ms
+	UnloadStreamsBegin: 1.540ms
+	PersistCurrentRevisions: 0.514ms
+	UnloadStreamsEnd: 0.006ms
+	GenerateScriptTypeHashes: 0.001ms
+	Untracked: 7118.116ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 8.533ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-GameNetworking_NetworkVariable
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1453 unused Assets / (1.4 MB). Loaded Objects now: 1974.
+Memory consumption went from 107.6 MB to 106.2 MB.
+Total: 9.060200 ms (FindLiveObjects: 0.236500 ms CreateObjectMapping: 0.063400 ms MarkObjects: 7.674500 ms  DeleteObjects: 1.083600 ms)
+
+Asset Pipeline Refresh (id=c8ddcf44046e1df438549661ee2e51c1): Total: 0.007 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Generated using Guid(9b0e2f1e86ec36b40b8dbf8bc393a674) (DefaultImporter) -> (artifact id: 'dcd6e9a3c7d44a223f297557328437dc') in 0.0180048 seconds
+Start importing Assets/Generated/NetworkStickman.controller using Guid(4d27d70ddb175cf44839fe0d44f31932) (NativeFormatImporter) -> (artifact id: 'd13dfb326332bcdd30ed6fdc04b0799b') in 0.0026749 seconds
+Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=abc9656542007e14fbe3a71ea96f9788): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Generated/Bullet.mat using Guid(6b1d67c232c2dc844b4bad55e0b09f4f) (NativeFormatImporter) -> (artifact id: '3ef51bee72e6840ae8fc43e112f20d02') in 0.0025648 seconds
+Refreshing native plugins compatible for Editor in 0.31 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3fc8a144628dc944195781d0f2109413): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Generated/NetworkBullet.prefab using Guid(94253b8483b6fcf4eb4d296dbb2ea55f) (PrefabImporter) -> (artifact id: '650de28c49808521cb318fff53b5d925') in 0.0238042 seconds
+Refreshing native plugins compatible for Editor in 0.32 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3bdd5a9429745884ba257d474c0c0f6a): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Generated/NetworkPlayer.prefab using Guid(dce123848cab3b845b30df2c582907cc) (PrefabImporter) -> (artifact id: '18d272a869b2823241c0cbb819443f9c') in 0.0232119 seconds
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0a14db6156bd8aa4dac30b4e9889a903): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=6164a46e961c9d545ac5535c63eed3cf): Total: 0.000 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Generated/NetworkPrefabsList.asset using Guid(c520240c85aa31d4fbe9bca54b044bb5) (NativeFormatImporter) -> (artifact id: '03f1c03d9757654efea5194457928965') in 0.0023774 seconds
+Refreshing native plugins compatible for Editor in 0.32 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=141830a86a6f5064ba970bbed6b66c3d): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4 unused Assets / (1.3 KB). Loaded Objects now: 2116.
+Memory consumption went from 105.4 MB to 105.4 MB.
+Total: 6.678500 ms (FindLiveObjects: 0.138800 ms CreateObjectMapping: 0.034000 ms MarkObjects: 6.463600 ms  DeleteObjects: 0.040400 ms)
+
+Start importing Assets/Generated/ArenaFloor.mat using Guid(8db4b865e0cfca14dbf3a45955b57cc0) (NativeFormatImporter) -> (artifact id: '9354eda25608b2fd0e2c5c50b39e5074') in 0.0061811 seconds
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4ac50b75b124f8540974c68114dce184): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: '135fac5d15cdb4c85000ff063cf7c467') in 0.0046988 seconds
+Start importing Assets/Generated/NetworkStickman.controller using Guid(4d27d70ddb175cf44839fe0d44f31932) (NativeFormatImporter) -> (artifact id: '40579143c03e7b4c9cfe9ae630e4c275') in 0.002178 seconds
+Start importing Assets/DefaultNetworkPrefabs.asset using Guid(d90f8224649fd494293f60ca58083d8a) (NativeFormatImporter) -> (artifact id: '65dc1efa96c5ee14e9b4475e5ad054ae') in 0.0028056 seconds
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7aacf18be321dbb41936b299779fc647): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Scenes using Guid(c756eb2388d5fe94e8e24b487d6c5011) (DefaultImporter) -> (artifact id: '88bac382a986e037d217a943c182e6f2') in 0.0163365 seconds
+Start importing Assets/Scenes/NetworkArena.unity using Guid(48a439e510709a64bb9b798ba6bd1f13) (DefaultImporter) -> (artifact id: 'd3dd2046dfe035a2d2c9fb51f2c32b80') in 0.0010299 seconds
+Refreshing native plugins compatible for Editor in 0.26 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4f35a5c3b96035d4091e360409c798cf): Total: 0.039 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: '708dfebeac905be885594e6487530ccc') in 0.0039707 seconds
+Start importing ProjectSettings/EditorBuildSettings.asset using Guid(0000000000000000b000000000000000) (LibraryAssetImporter) -> (artifact id: '2a39e877882e2ccf2f492bbf46efe38c') in 0.0023988 seconds
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a01b980319e58a64292e0eb51ff864d0): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=885ae1695a8b16f4d8dfa8a22389136c): Total: 0.012 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+PROJECT_BUILD_COMPLETE
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectBuilder:BuildProject () (at Assets/Editor/ProjectBuilder.cs:30)
+
+(Filename: Assets/Editor/ProjectBuilder.cs Line: 30)
+
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Edsel-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Edsel channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0
